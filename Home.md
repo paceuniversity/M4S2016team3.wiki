@@ -4,6 +4,10 @@ Welcome to the M4S2016team3 wiki!
 
 **Nom application** : SenSalon
 
+[Téléchargement de l'application](https://github.com/paceuniversity/M4S2016team3/blob/master/SenSalon_v2/M4SAndroidProject.apk?raw=true)
+
+[Vidéo de présentation](https://youtu.be/6nIzknxkXr0)
+
 ### Membres: 
 * Lionnel Patrick DOOKO 
 * Khadim GAYE 
