@@ -1,5 +1,7 @@
 Welcome to the M4S2016team3 wiki!
 
+![Logo](https://github.com/paceuniversity/M4S2016team3/blob/master/images/icons/hair-cut-tool.png?raw=true)
+
 **Nom Projet** : Gestion de la localisation des salons de coiffures
 
 **Nom application** : SenSalon
