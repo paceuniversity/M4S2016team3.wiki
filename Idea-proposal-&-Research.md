@@ -16,6 +16,9 @@ Notre application offre les fonctionnalités suivantes :
 
 **4. How is this solution unique? How does it relate to existing solutions on the market? What are 5 solutions similar or related to what you want to do in the Google Play Store. Do the research and know that you are probably not reinventing the wheel!**
 
+Une recherche sur Playstore avec les termes "Salon de coiffure", "hairdresser" ou encore "Barber shop" nous renvoie dans la grande majorité à des applications de jeux. 
+Nous avons poussé la recherche et cela nous a permis de trouvé des applications proposant des modèles de coiffures pour hommes, femmes ou ethniques..., mais pour la localisation et la notation des salons surtout en Afrique et particulièrement au Sénégal, notre application est une grande innovation.
+
 **5. What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.**
 
 Nous avons utilisés les technologies suivantes : 
